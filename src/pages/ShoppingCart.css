@@ -1,0 +1,92 @@
+.shopping-cart-page {
+    padding: 3rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cart-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #1a4d1d;
+    text-align: center;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.5rem;
+    color: #666;
+}
+
+.cart-items-container {
+    margin-bottom: 2rem;
+}
+
+.cart-summary {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.summary-text {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    color: #333;
+}
+
+.summary-text span {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #2c5f2d;
+    margin-left: 1rem;
+}
+
+.cart-actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.continue-shopping-btn,
+.checkout-btn {
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.continue-shopping-btn {
+    background: #2c5f2d;
+    color: white;
+}
+
+.checkout-btn {
+    background: #2c5f2d;
+    /* same color, maybe different style? */
+    color: white;
+    /* Requirement: Checkout button (no backend logic required) */
+}
+
+/* Let's make one primary one secondary */
+.continue-shopping-btn {
+    background: transparent;
+    border: 2px solid #2c5f2d;
+    color: #2c5f2d;
+}
+
+.checkout-btn {
+    background: #2c5f2d;
+    color: white;
+}
+
+.continue-shopping-btn:hover,
+.checkout-btn:hover {
+    opacity: 0.9;
+}
